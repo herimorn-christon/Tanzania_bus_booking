@@ -1,0 +1,25 @@
+cd backend && node scripts/setupDatabase.js
+
+cd backend && node scripts/seedSampleData.js
+cd backend && npm install
+
+cd backend && npm run setup
+
+cd backend && npm run seed
+
+cd backend && npm run dev
+
+npx next dev
+
+
+🔑 ADMIN: admin@tanzaniabus.com / admin123
+🔑 AGENT: agent@tanzaniabus.com / agent123  
+🔑 DRIVER: driver@tanzaniabus.com / driver123
+🔑 CONDUCTOR: conductor@tanzaniabus.com / conductor123
+🔑 PASSENGER: peter@example.com / passenger123
+🔑 PASSENGER: sarah@example.com / passenger123
+
+
+💰 WELCOME10 - 10% off for new users
+💰 STUDENT50 - TZS 5,000 off for students  
+💰 HOLIDAY20 - 20% off holiday special
